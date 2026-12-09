@@ -3,15 +3,20 @@ import Layout from "@/layouts/Layout.astro";
 import { Home } from "@/components/home";
 import { docsRoute } from "@/lib/shared";
 import Logo from "@/assets/logo.svg";
+import LogoLight from "@/assets/logo-light.svg";
 ---
 
-<Layout title="lekhoinguyen06" description="Le Khoi Nguyen's personal website">
+<Layout title="Le Khoi Nguyen" description="Le Khoi Nguyen's personal website">
     <Home client:load pathname={Astro.url.pathname} params={Astro.params}>
         <div class="p-8 gap-8 flex flex-col items-center justify-center text-center flex-1">
-            <Logo class="w-16 h-16" />
-            <span>
-                Use the search bar to find what you want to know about me.
-            </span>
+            <Logo class="w-16 h-16 dark:hidden" />
+            <LogoLight class="w-16 h-16 hidden dark:block" />
+            <a
+                href={docsRoute}
+                class="bg-fd-foreground text-fd-primary-foreground py-2 px-4 rounded-full"
+            >
+                Start
+            </a>
         </div>
     </Home>
 </Layout>
