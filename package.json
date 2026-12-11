@@ -6,6 +6,7 @@
   "scripts": {
     "build": "astro build",
     "dev": "astro dev",
+    "studio": "bunx @fumadocs-editor/studio",
     "preview": "astro preview",
     "start": "astro dev",
     "types:check": "astro sync && tsc --noEmit",
